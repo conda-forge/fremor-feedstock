@@ -1,7 +1,6 @@
 schema_version: 1
 
 context:
-  python_min: "3.11"
   version: "1.0.3"
 
 package:
@@ -13,7 +12,7 @@ source:
   sha256: 16ebe02c795e549ce87363251fe8e95a664e64feb84c3dbabec62a4f772ebf3b
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
@@ -52,9 +51,14 @@ tests:
 
 about:
   summary: Model output rewriter (CMORizer) for FRE/FMS based models
+  description: |
+    Model output rewriter (CMORizer) for FRE/FMS based models.
+    DOI: https://doi.org/10.5281/zenodo.XXXXXXX
   license: Apache-2.0
   license_file: LICENSE.md
   homepage: https://pypi.org/project/fremor/
+  repository: https://github.com/NOAA-GFDL/fremor
+  documentation: https://noaa-gfdl.readthedocs.io/projects/fremor/en/latest/
 
 extra:
   recipe-maintainers:
